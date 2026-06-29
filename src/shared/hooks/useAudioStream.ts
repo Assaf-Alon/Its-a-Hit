@@ -281,7 +281,7 @@ export const useAudioStream = () => {
                 height: '0', 
                 width: '0', 
                 videoId: videoId,
-                host: 'https://www.youtube',
+                host: 'https://www.youtube.com',
                 playerVars: { 
                     'autoplay': 0, 
                     'controls': 0, 
